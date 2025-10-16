@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>HTML Table Example</title>
+<style>
+  table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse; /* Optional: Makes borders single line */
+  }
+  th, td {
+    padding: 8px; /* Optional: Adds spacing within cells */
+    text-align: left; /* Optional: Aligns text to the left */
+  }
+</style>
+</head>
+<body>
+
+  <h1>Student Information</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Alice</td>
+        <td>15</td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Bob</td>
+        <td>16</td>
+        <td>11</td>
+      </tr>
+      <tr>
+        <td>Charlie</td>
+        <td>14</td>
+        <td>9</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">End of Student List</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>
